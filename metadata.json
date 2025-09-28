@@ -1,0 +1,5 @@
+{
+  "name": "AI Chatbot",
+  "description": "A sleek and responsive chatbot application powered by the Gemini API for real-time, streaming conversations.",
+  "requestFramePermissions": []
+}
